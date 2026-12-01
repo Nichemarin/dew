@@ -10,6 +10,7 @@
             color: red;
         }
     </style>
+    <script src="temas.js" defer></script>
 </head>
 <body>
     <h1>Formulario de Suscripción</h1>
@@ -18,12 +19,12 @@
             <legend>Datos personales</legend>
             <p>
                 <label for="nombre">Nombre: </label>
-                <input type="text" name="nombre" id="nombre" minlength="3">
+                <input type="text" name="nombre" id="nombre" required>
                 <span class="error"></span>
             </p>
             <p>
                 <label for="dni">DNI: </label>
-                <input type="text" name="dni" id="dni" >
+                <input type="text" name="dni" id="dni" required pattern="[0-9]{8}-[A-Z]">
                 <span class="error"></span>
             </p>
         </fieldset>
@@ -41,6 +42,7 @@
         </fieldset>
         <fieldset>
             <legend>Temas</legend>
+            
             <span class="error"></span>
             <!-- <input type="checkbox" name="tema[]" id="Cocina" value="Cocina" >
             <label for="Cocina">Cocina</label>
